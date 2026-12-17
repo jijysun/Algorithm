@@ -9,9 +9,13 @@
 
 ## 문제 풀이 사이트
 
-- [Boj.kr](http://boj.kr/) ([solved.ac](http://solved.ac/))
-    - 실버1 ~ 골드1 에서 랜덤, 난이도는 블라인드 처리, 한국어 문제만 풀이
-- Programmers CodingTest ([프로그래머스](https://school.programmers.co.\kr/learn/challenges?order=recent&languages=cpp&page=1))
+[Boj.kr](http://boj.kr/) ([solved.ac](http://solved.ac/))
+- 실버1 ~ 골드1 에서 랜덤, 난이도는 블라인드 처리, 한국어 문제만 풀이
+- 내가 안 푼 문제 중 실버5~골드3: ``` *s5..g3 s#1000.. -@me %ko o? ```
+- 구현, 시뮬레이션, 탐색 정도만: ``` *s1..g3 (#simulation | #implementation | #bfs | #bruteforcing) s#1000.. -@me %ko ```
+
+
+Programmers CodingTest ([프로그래머스](https://school.programmers.co.\kr/learn/challenges?order=recent&languages=cpp&page=1))
   - 최대 난이도 Lv.4 까지의 여러 문제 온라인 풀이
   
 <br>
